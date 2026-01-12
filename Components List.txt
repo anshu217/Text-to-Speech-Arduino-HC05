@@ -1,0 +1,9 @@
+Arduino UNO
+HC-05 Bluetooth Module
+LM386 Audio Amplifier IC
+Speaker
+Resistors
+Capacitors
+Breadboard
+Jumper Wires
+Mobile Application : Serial Bluetooth Terminal
